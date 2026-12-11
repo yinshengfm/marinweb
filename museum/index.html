@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F1EA">
+  <title>午夜标本馆 · 人类物种鉴定</title>
+  <meta name="description" content="午夜过后，一家没有名字的标本馆照常营业。走完一圈，你已经躺在标签上了。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="back" href="../../index.html">← 返回</a>
+
+  <main class="page">
+    <!-- 门厅 -->
+    <section class="screen screen-intro" id="screen-intro">
+      <p class="kicker">EST. 1963 · 不对外开放</p>
+      <h1 class="museum-title js-egg" id="museumTitle">午夜标本馆</h1>
+      <p class="lede">馆员不问你问题，只让你在馆里走一圈。<br>走完，你已经躺在你的展厅里上了。</p>
+      <p class="count">12 题 · 约 90 秒</p>
+      <button class="btn-primary" id="startBtn" type="button">进 馆</button>
+    </section>
+
+    <!-- 展厅 -->
+    <section class="screen screen-quiz" id="screen-quiz" hidden>
+      <div class="quiz-head">
+        <span class="q-index" id="qIndex">01 / 12</span>
+        <button class="btn-text" id="quitBtn" type="button">离馆</button>
+      </div>
+      <h2 class="q-text" id="qText"></h2>
+      <div class="options" id="options"></div>
+      <p class="progress"><i id="progressBar"></i></p>
+    </section>
+
+    <!-- 标签 -->
+    <section class="screen screen-result" id="screen-result" hidden>
+      <div id="labelMount"></div>
+
+      <div class="actions">
+        <button class="btn-primary" id="saveBtn" type="button">保存这张标签</button>
+        <button class="btn-line" id="againBtn" type="button">再测一次</button>
+      </div>
+
+      <p class="disclaimer">本馆为虚构设定，所有标签仅供娱乐，不构成任何专业意见。</p>
+    </section>
+  </main>
+
+  <div class="egg" id="egg" role="status" aria-live="polite">LOVE FOR PJZ</div>
+
+  <script src="data.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
