@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的小站</title>
+  <meta name="description" content="自己写的小游戏和小工具合集，打开就能玩，不用登录，不用安装。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">MY LITTLE SITE</p>
+    <h1>我做的小东西</h1>
+    <p class="sub">一堆自己写的小游戏和小工具。不用登录，不用安装，点开就能用。</p>
+  </header>
+
+  <main>
+    <section class="grid" aria-label="项目列表">
+      <!-- 复制下面这一整段 <a class="card"> 就能加一个新项目，改 href、标题、描述、标签即可 -->
+      <a class="card" href="apps/snake/index.html">
+        <div class="thumb thumb-snake" aria-hidden="true">🐍</div>
+        <div class="card-body">
+          <h2>贪吃蛇</h2>
+          <p>三档难度、音效、手机滑动，最高分按难度分开记录。</p>
+          <span class="tag">游戏 · Canvas</span>
+        </div>
+      </a>
+
+      <div class="card card-add">
+        <div class="thumb thumb-add" aria-hidden="true">＋</div>
+        <div class="card-body">
+          <h2>再加一个</h2>
+          <p>在 apps/ 下新建一个文件夹，放上自己的 index.html，然后复制上面那张卡片。</p>
+          <span class="tag">说明见 README</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year">2026</span> 我的小站 · 纯静态，没有后端</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
